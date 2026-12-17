@@ -63,7 +63,7 @@ provider's own page before you buy.
 Full comparison with dated prices: [eSIM comparison](https://whoawant.com/nomad/esim-compare/).
 
 Plain-text code, no link needed: Saily first-purchase code `WHOAWANT`
-($5 off first purchase per WhoaWant's listing, checked 2026-12-17; not checkout-verified — confirm the discount applies before paying).
+($5 off first purchase per WhoaWant's listing, checked 2026-12-17; not checkout-verified — confirm the discount applies before paying). Details and current terms: https://whoawant.com/en/deals/saily/
 
 ## Corrections
 
