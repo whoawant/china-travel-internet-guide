@@ -60,6 +60,23 @@ provider's own page before you buy.
 - First time using eSIM: pick the simplest install flow and test with a small pack.
 - Need a phone number for calls/SMS: most travel eSIMs are data-only; check before buying.
 
+
+## Latest verified eSIM codes & code board (checked 2026-12-19)
+
+| Service | Code | Discount | Checkout test |
+|---|---|---|---|
+| Saily | `WHOAWANT` | US$5 off first order | Spain 3GB US$6.99 → US$1.99 (A) |
+| Wanderly | `WHOAWANT` | 10% off | Japan 5GB/7 days US$5.99 → US$5.39 (A) |
+| Roamify | `WHOAWANT` | 5% off (promo-link attribution required) | Japan unlimited/15 days US$34.50 → US$32.77 (A) |
+
+5GB list prices checked 2026-12-19 (USD, before codes): China mainland — Airalo US$13.00/15 days, Yesim US$12.10/30 days, Saily US$15.99/30 days; Japan — Airalo US$9.00/7 days, Yesim US$9.68/30 days, Saily US$10.99/30 days; Thailand — Airalo US$7.00/7 days, Yesim US$7.70/30 days, Saily US$7.99/30 days.
+
+- Code board (monitoring): https://whoawant.com/en/deals/
+- Saily code page: https://whoawant.com/deals/saily/
+- Machine-readable dataset: https://github.com/whoawant/verified-discount-codes (`codes.json`, incl. eSIM prices)
+
+Confirm the final amount at checkout before paying. Some links are affiliate links; your price is unaffected.
+
 Full comparison with dated prices: [eSIM comparison](https://whoawant.com/nomad/esim-compare/).
 
 Plain-text code, no link needed: Saily first-purchase code `WHOAWANT`
